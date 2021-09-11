@@ -1,4 +1,4 @@
-** Project Background: Explain a brief overview of the project and its background.
+**Project Background:** Explain a brief overview of the project and its background.
 
 **Purpose of Document:** The purpose of test plan document is to provide details on how testing process will be conducted for a given project.
 
